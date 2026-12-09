@@ -48,4 +48,4 @@ Solo Developer — responsible for:
 
 ### Development Status
 
-The core gameplay loop is currently implemented as an experimental prototype.
+
