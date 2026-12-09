@@ -1,6 +1,10 @@
-I'm a game developer.
-
+<p align="right">
+  <a href="README.md">English</a> |
+  <a href="README.ko.md">한국어</a>
+</p>
 **[한국어 포트폴리오는 이 링크를 눌러주시기 바랍니다.](github.com/pingu0427/README_KR.md)**
+
+I'm a game developer.
 
 Currently, I'm developing **[Terrafarmer](https://store.steampowered.com/app/3835080/Terrafarmer/)**, a solo-developed strategy game built with [Godot Engine](https://godotengine.org). I work across the entire development process, from game design and system planning to gameplay programming, UI implementation and art design.
 
