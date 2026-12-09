@@ -1,4 +1,4 @@
-I'm an indie game developer.
+I'm a game developer.
 
 Currently, I'm developing **[Terrafarmer](https://store.steampowered.com/app/3835080/Terrafarmer/)**, a solo-developed strategy game built with [Godot Engine](https://godotengine.org). I work across the entire development process, from game design and system planning to gameplay programming, UI implementation and art design.
 
